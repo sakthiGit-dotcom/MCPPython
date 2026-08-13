@@ -9,7 +9,9 @@ jobs:
       - uses: actions/setup-node@v3
         with:
           node-version: '20'
-      - name: Install deps
+      - name: Install playwright
+        run: npm install @playwright/latest
+      - name: Install mcp
         run: npm install @playwright/mcp
       - name: Install browsers
         run: npx playwright install chromium
