@@ -10,7 +10,7 @@ jobs:
         with:
           node-version: '20'
       - name: Install playwright
-        run: npm install @playwright/latest
+        run: npm init playwright@latest
       - name: Install mcp
         run: npm install @playwright/mcp
       - name: Install browsers
