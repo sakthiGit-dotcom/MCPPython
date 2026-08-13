@@ -10,10 +10,10 @@ jobs:
         with:
           node-version: '20'
       - name: Install playwright
-        run: npm init playwright@latest
+        run: pip install playwright    
       - name: Install mcp
         run: npm install @playwright/mcp
       - name: Install browsers
-        run: npx playwright install chromium
+        run: python -m playwright install 
       - name: Run MCP tests
         run: python tests/test_mcp.py
